@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  background: url(./img/banner.png) center / cover no-repeat;
+  height: 549px;
+  display: flex;
+  align-items: center;
+}
+
+.banner img {
+  width: 480px;
+}
+
+/* ============================= */
+/* GALLERY SECTION */
+/* ============================= */
+
+.gallery-section {
+  margin-top: 100px;
+}
+
+/* BODY TEXT */
+.gallery-section .body {
+  padding-left: 15%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 
+  'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 
+  'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 25px;
+}
+
+.gallery-section .body img {
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* SECTION BACKGROUND */
+.gallery-section .content {
+  width: 1140px;
+  height: 709px;
+  margin: 120px auto 0;
+  background: url(./img/body.png) center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Swiper container */
+.gallery-section .swiper {
+  width: 998px; 
+}
+
+
+/* Slide */
+.gallery-section .swiper-slide {
+  display: flex;
+  justify-content: center;
+}
+
+/* Gambar */
+.gallery-section .swiper-slide img {
+  width: 670px;
+  height: 509px;
+  object-fit: cover;
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+/* QUOTE AREA */
+.qoute {
+  width: 1140px;
+   margin: 50px auto 100px; 
+}
+
+.qoute img {
+  display: block;
+}
